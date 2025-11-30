@@ -5,7 +5,7 @@ from telegram import Update
 from telegram.ext import Updater, CommandHandler, MessageHandler, Filters, CallbackContext, ConversationHandler
 
 
-TOKEN = "8528094155:AAF5VigaSswBFL-b1ziHbovhELPob-Edr18"  
+TOKEN = "7988292630:AAHrWY-CSurYMzf34AKkG3Y5bdlMAtTRoJQ"  
 
 fake = Faker()
 USERNAME, = range(1)
